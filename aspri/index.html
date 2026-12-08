@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12294d">
+<title>ASPRI AI</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+html,body{margin:0;min-height:100%;background:#12294d;color:#fff;font:16px/1.5 system-ui,Roboto,sans-serif}
+#ld{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;box-sizing:border-box;text-align:center}
+#ld img{width:96px;border-radius:22px}h1{margin:0;font-size:22px}p{margin:0;max-width:340px}
+form{display:grid;gap:10px;width:min(320px,100%)}[hidden]{display:none!important}
+label{text-align:left;font-size:14px}input,button{font:inherit;width:100%;box-sizing:border-box;border:0;border-radius:11px;padding:13px;text-align:center}
+#code{letter-spacing:3px;text-transform:uppercase;font-weight:700}button{background:#2fb7a4;color:#06231f;font-weight:700}button:disabled{opacity:.5}
+</style>
+</head>
+<body>
+<div id="ld"><img src="icons/icon-192.png" alt=""><h1>ASPRI AI</h1><p id="msg" role="status">Memuat…</p>
+<form id="f" hidden><label>Kode dari ASPRI di komputer<input id="code" required autocomplete="off" maxlength="12" placeholder="XXXXX-XXXXX"></label><label>Nama perangkat<input id="nm" maxlength="40" value="HP saya"></label><button id="go">Hubungkan</button></form>
+<button id="rt" hidden style="width:auto;padding:12px 24px">Coba lagi</button></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
